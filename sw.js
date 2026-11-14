@@ -1,5 +1,5 @@
 /* Дартс Лига — офлайн-кеш */
-const CACHE = 'darts-liga-v4';
+const CACHE = 'darts-liga-v5';
 const ASSETS = [
   './',
   './index.html',
